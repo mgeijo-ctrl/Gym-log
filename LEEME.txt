@@ -1,0 +1,6 @@
+GYM LOG — instalación
+1. Para probar en PC: abrí index.html en Chrome, Edge o Firefox. Los datos se guardan localmente si el navegador lo permite.
+2. Para iPhone: publicá los archivos de esta carpeta en un alojamiento web estático HTTPS (por ejemplo GitHub Pages o Netlify). Conservá los nombres y la estructura. Abrí la URL publicada en Safari; Compartir > Agregar a inicio > Abrir como app web (si aparece) > Agregar.
+3. Una vez cargada en HTTPS, la app almacena los archivos para uso sin conexión mediante un service worker. Probá una segunda apertura sin conexión antes de depender de ella.
+4. No tiene cuentas, servidores de datos ni sincronización con iCloud. Exportá copias JSON desde Ajustes. El almacenamiento local puede perderse al borrar datos del navegador.
+5. No requiere instalar librerías ni pagar una suscripción a la app. El alojamiento web se configura por separado.
