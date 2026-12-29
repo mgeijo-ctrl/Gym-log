@@ -7,3 +7,6 @@ GYM LOG — instalación
 
 6. Objetivos: Gym Log usa el último registro válido de cada ejercicio, el rango de reps y el esfuerzo registrado para sugerir la siguiente sesión. Si no hay historial, no estima los kilos. Los objetivos se aplican a campos vacíos, no marcan series completadas. Ajustá el salto de peso al equipo disponible.
 7. Reemplazos: tocá el nombre del ejercicio durante la sesión y elegí una alternativa. Cada ejercicio conserva su propio historial y no se copian los kilos de otro movimiento. Los datos anteriores de Gym Log siguen siendo compatibles.
+
+8. Descanso: tocá 60/90/120 s para iniciar. Cuando llega a cero, Gym Log emite un pitido breve mediante Web Audio. En Ajustes podés probar el sonido. En iPhone, mantené la web app en primer plano, con el volumen multimedia habilitado; iOS puede suspender la app al bloquear la pantalla.
+9. Técnica: tocá el botón al lado del ejercicio; incluye posición inicial, movimiento, regreso y errores comunes. Las 66 fichas se consultan sin conexión y cubren los ejercicios de rutina y sus reemplazos. Referencias generales: https://www.acefitness.org/resources/everyone/exercise-library/ y https://www.mayoclinic.org/es/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842 .
